@@ -51,9 +51,9 @@ ASK SDK v2 for Node.js provides the following helper classes to help you build t
 const Alexa = require('ask-sdk');
 
 const myImage = new Alexa.ImageHelper()
-						.withDescription('FooDescription')
-						.addImageInstance('http://BarImageSource')
-						.getImage();
+	.withDescription('FooDescription')
+	.addImageInstance('http://BarImageSource')
+	.getImage();
 ```
 
 **`PlainTextContentHelper`**
@@ -62,10 +62,10 @@ const myImage = new Alexa.ImageHelper()
 const Alexa = require('ask-sdk');
 
 const myTextContent = new Alexa.PlainTextContentHelper()
-								.withPrimaryTexT('Foo')
-								.withSecondaryText('Bar')
-								.withTertiaryText('Baz')
-								.getTextContent();
+	.withPrimaryTexT('Foo')
+	.withSecondaryText('Bar')
+	.withTertiaryText('Baz')
+	.getTextContent();
 ```
 
 **`RichTextContentHelper`**
@@ -74,8 +74,8 @@ const myTextContent = new Alexa.PlainTextContentHelper()
 const Alexa = require('ask-sdk');
 
 const myTextContent = new Alexa.RichTextContentHelper()
-								.withPrimaryTexT('Foo')
-								.withSecondaryText('Bar')
-								.withTertiaryText('Baz')
-								.getTextContent();
+	.withPrimaryTexT('Foo')
+	.withSecondaryText('Bar')
+	.withTertiaryText('Baz')
+	.getTextContent();
 ```
