@@ -52,7 +52,7 @@ ASK SDK v1 adapter allows v1 and v2 request handlers to run side-by-side. Howeve
 
 The v2 request handlers are accessed *after* v1 request handlers, and only if there is no v1 handler that can handle the request. Therefore, if you replace a v1 handler with a v2 handler, make sure to remove the code for the v1 handler.
 
-The following code sample shows how to add a v2 request handler that can handle the `AMAZON.HelpIntent` to the existing [hello world sample skill](https://github.com/alexa/skill-sample-nodejs-hello-world/blob/master/src/index.js). In this example, the original v1 `AMAZON.HelpIntent` handler has been removed from the `handlers` constant.
+The following code sample shows how to add a v2 request handler that can handle the `AMAZON.HelpIntent` to the existing [hello world sample skill](https://github.com/alexa/skill-sample-nodejs-hello-world/tree/legacy). In this example, the original v1 `AMAZON.HelpIntent` handler has been removed from the `handlers` constant.
 
 ```javascript
 'use strict';
