@@ -9,7 +9,7 @@ const handle = async function(handlerInput) {
       const { requestEnvelope, serviceClientFactory } = handlerInput;
       const { deviceId } = requestEnvelope.context.System.device;
       const deviceAddressServiceClient = serviceClientFactory.getDeviceAddressServiceClient();
-      const address = JSON.parse(await deviceAddressServiceClient.getFullAddress(deviceId));
+      const address = await deviceAddressServiceClient.getFullAddress(deviceId);
       // other handler logic goes here
 }
 ```
