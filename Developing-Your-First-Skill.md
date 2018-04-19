@@ -163,6 +163,7 @@ exports.handler = async function (event, context) {
   }
   
   return skill.invoke(event,context);
+}
 ```
 
 The function creates an SDK instance using the `SkillBuilders.custom`builder. The `addRequestHandlers` builder function registers the request handlers. The function is exported as the Lambda handler function. 
