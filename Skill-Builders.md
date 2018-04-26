@@ -29,7 +29,7 @@ interface CustomSkillBuilder extends BaseSkillBuilder {
 }
 ```
 
-`StandardSkillBuilder` is available only in the `ask-sdk` package. It uses `DynamoDbPersistentAdapter` and `DefaultApiClient` to unlock full SDK features. It also provides helper functions for configuring the Dynamo DB table options.
+`StandardSkillBuilder` is available only in the `ask-sdk` package. It uses `DynamoDbPersistenceAdapter` and `DefaultApiClient` to unlock full SDK features. It also provides helper functions for configuring the Dynamo DB table options.
 
 **Interface**
 
