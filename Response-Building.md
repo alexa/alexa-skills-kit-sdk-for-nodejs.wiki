@@ -62,7 +62,7 @@ const myImage = new Alexa.ImageHelper()
 const Alexa = require('ask-sdk');
 
 const myTextContent = new Alexa.PlainTextContentHelper()
-	.withPrimaryTexT('Foo')
+	.withPrimaryText('Foo')
 	.withSecondaryText('Bar')
 	.withTertiaryText('Baz')
 	.getTextContent();
@@ -74,7 +74,7 @@ const myTextContent = new Alexa.PlainTextContentHelper()
 const Alexa = require('ask-sdk');
 
 const myTextContent = new Alexa.RichTextContentHelper()
-	.withPrimaryTexT('Foo')
+	.withPrimaryText('Foo')
 	.withSecondaryText('Bar')
 	.withTertiaryText('Baz')
 	.getTextContent();
