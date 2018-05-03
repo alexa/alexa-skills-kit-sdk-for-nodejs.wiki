@@ -11,16 +11,16 @@ getInSkillProducts(locale : string, purchasable? : string, entitled? : string, p
 getInSkillProduct(locale : string, productId : string) : Promise<services.monetization.InSkillProduct> 
 ```
 
-``locale`` can be retrieved from the request at ``handlerInput.requestEnvelope.request.locale``.   
-``purchasable`` can be provided as ``null`` to retrieve all in-skill products and as PURCHASABLE or NOT_PURCHASABLE to filter the response on purchasability.   
-``productType`` can be provided as ``null`` to retrieve in-skill products of all types or as ENTITLEMENT or SUBSCRIPTION to filter by product type.   
-``entitled`` can be provided as ``null`` to retrieve all in-skill products and as ENTITLED or NOT_ENTITLED to filter the response on entitlement status.   
-``nextToken`` is required for paginated queries. ``maxResults`` allows skills to control records retrieved per API call. The default page size is 100 records.   
-``productId`` specifies the in-skill product to be retrieved.   
+- ``locale`` can be retrieved from the request at ``handlerInput.requestEnvelope.request.locale``.   
+- ``purchasable`` can be provided as ``null`` to retrieve all in-skill products and as ``PURCHASABLE`` or ``NOT_PURCHASABLE`` to filter the response on purchasability.   
+- ``productType`` can be provided as ``null`` to retrieve in-skill products of all types or as ``ENTITLEMENT`` or ``SUBSCRIPTION`` to filter by product type.   
+- ``entitled`` can be provided as ``null`` to retrieve all in-skill products and as ``ENTITLED`` or ``NOT_ENTITLED`` to filter the response on entitlement status.   
+- ``nextToken`` is required for paginated queries. ``maxResults`` allows skills to control records retrieved per API call. The default page size is 100 records.   
+- ``productId`` specifies the in-skill product to be retrieved.   
 
 #### getInSkillProducts()
 
-The getInSkillProducts method retrieves all associated in-skill products for the current skill along with purchasability and entitlement indications for each in-skill product for the current skill and customer.
+The ``getInSkillProducts`` method retrieves all associated in-skill products for the current skill along with purchasability and entitlement indications for each in-skill product for the current skill and customer.
 
 ```javascript
 const Alexa = require('ask-sdk-core');
@@ -73,7 +73,7 @@ The API response contains an array of in-skill product records.
 
 #### getInSkillProduct()
 
-The getInSkillProduct API retrieves the product record for a single in-skill product identified by a given productId. 
+The ``getInSkillProduct`` API retrieves the product record for a single in-skill product identified by a given productId. 
 
 ```javascript
 const Alexa = require('ask-sdk-core');
