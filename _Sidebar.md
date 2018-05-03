@@ -9,6 +9,7 @@
 * [[Response Building|Response-Building]]
 * [[Alexa Service Clients|Alexa-Service-Clients]]
 * [[Skill Builders|Skill-Builders]]
+* [[Managing In-Skill Purchases|Managing-In-Skill-Purchases]]
 
 **Samples**
 
