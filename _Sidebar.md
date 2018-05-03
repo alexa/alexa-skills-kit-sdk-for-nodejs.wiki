@@ -20,3 +20,6 @@
 * [Quiz Game](https://github.com/alexa/skill-sample-nodejs-quiz-game)
 * [City Guide](https://github.com/alexa/skill-sample-nodejs-city-guide)
 * [Pet Match](https://github.com/alexa/skill-sample-nodejs-petmatch)
+* [High Low Game](https://github.com/alexa/skill-sample-nodejs-highlowgame)
+* [Decision Tree](https://github.com/alexa/skill-sample-nodejs-decision-tree)
+* [Device Address API](https://github.com/alexa/skill-sample-node-device-address-api)
