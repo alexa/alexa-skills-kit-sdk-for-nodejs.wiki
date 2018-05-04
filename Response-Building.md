@@ -16,7 +16,7 @@ interface ResponseBuilder {
     addElicitSlotDirective(slotToElicit: string, updatedIntent?: Intent): this;
     addConfirmSlotDirective(slotToConfirm: string, updatedIntent?: Intent): this;
     addConfirmIntentDirective(updatedIntent?: Intent): this;
-    addAudioPlayerPlayDirective(playBehavior: interfaces.audioplayer.PlayBehavior, url: string, token: string, offsetInMilliseconds: number, expectedPreviousToken?: string): this;
+    addAudioPlayerPlayDirective(playBehavior: interfaces.audioplayer.PlayBehavior, url: string, token: string, offsetInMilliseconds: number, expectedPreviousToken?: string, audioItemMetadata? : AudioItemMetadata): this;
     addAudioPlayerStopDirective(): this;
     addAudioPlayerClearQueueDirective(clearBehavior: interfaces.audioplayer.ClearBehavior): this;
     addRenderTemplateDirective(template: interfaces.display.Template): this;
