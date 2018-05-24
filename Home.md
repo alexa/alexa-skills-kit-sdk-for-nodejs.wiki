@@ -1,3 +1,5 @@
+*[[English|Home]] | [[日本語|[Japanese]-Home]]*
+
 The ASK SDK v2 for Node.js makes it easier for you to build highly engaging skills by allowing you to spend more time implementing features and less time writing boilerplate code.
 
 To help you get started with the SDK, see the following resources.
