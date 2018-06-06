@@ -50,7 +50,7 @@ exports.handler = function(event, context, callback) {
 
 ASK SDK v1 adapter allows v1 and v2 request handlers to run side-by-side. However, we recommend using v2 request handlers when extending your Alexa skill as it will provide full access to ASK SDK v2 for Node.js features. 
 
-The v2 request handlers are accessed *after* v1 request handlers, and only if there is no v1 handler that can handle the request. Therefore, if you replace a v1 handler with a v2 handler, make sure to remove the code for the v1 handler.
+The v2 request handlers are accessed *after* v1 request handlers, and only if there is no v1 handler that can handle the request. Therefore, if you replace a v1 handler with a v2 handler, make sure to remove the code for the v1 handler. Also, it's important to remove the `Unhandled` function from your v1 handler if you are adding v2 handlers. Otherwise, all event will be captured `Unhandled` function before they reach v2 handlers. 
 
 The following code sample shows how to add a v2 request handler that can handle the `AMAZON.HelpIntent` to the existing [hello world sample skill](https://github.com/alexa/skill-sample-nodejs-hello-world/tree/last-with-sdk-v1). In this example, the original v1 `AMAZON.HelpIntent` handler has been removed from the `handlers` constant.
 
@@ -90,7 +90,7 @@ const handlers = {
 const HelpIntentHandler = {
     canHandle : function({requestEnvelope}) {
         return requestEnvelope.request.type === 'IntentRequest'
-        && requestEvelope.request.intent.name === 'AMAZON.HelpIntent';
+        && requestEnvelope.request.intent.name === 'AMAZON.HelpIntent';
     },
     handle : function({responseBuilder}){
         const speechOutput = 'This is the Hello World Sample Skill. ';
