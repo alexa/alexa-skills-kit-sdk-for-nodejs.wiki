@@ -29,6 +29,11 @@ interface ResponseBuilder {
 
 ```
 
+The following ResponseBuilder function is only available in the [public beta SDK](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs/tree/2.x_public-beta):
+```typescript
+withCanFulfillIntent(canFulfillIntent : CanFulfillIntent) : this;
+```
+
 The following example shows how to construct a response using `ResponseBuilder` helper functions.
 
 ```javascript
