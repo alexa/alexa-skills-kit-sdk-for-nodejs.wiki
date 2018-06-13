@@ -2,7 +2,7 @@ This guide describes how to use the ASK SDK v2 for Node.js in your project.
 
 ## Prerequisites
 
-* An [NPM](https://www.npmjs.com/) project.
+* An [NPM](https://www.npmjs.com/) project. For information on how to set up a NPM project, please see [this](https://docs.npmjs.com/getting-started/creating-node-modules).
 * A suitable Node.js development environment. The ASK SDK v2 for Node.js requires Node 4.3.2 or above.
 
 ## Adding the ASK SDK to Your Project
